@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather HQ</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+    <header class="site-header">
+        <h1 class="site-title">WeatherHQ</h1>
+
+    </header>
+
+
+
+<div class="page">
+
+
+    <div class="container">
+    <h1>Know Weather Details</h1>
+
+    <form method="POST">
+        <input type="text", name="city" placeholder="City" required>
+        <button type="submit">Go</button>
+    </form>
+
+    {% if error %}
+    <p class="error">{{error}}</p>
+    {% endif %}
+
+    {% if weather %}
+    <div class="card">
+        <h2>{{weather.city}}</h2>
+        <p>🌡Temperature:{{weather.temp}}°C</p>
+        <p>💧Humidity:{{weather.humidity}}</p>
+        <p>🌬 Wind Speed:{{weather.wind}}</p>
+    </div>
+    {% endif %}
+</div>
+
+</div>
+    
+</body>
+</html>

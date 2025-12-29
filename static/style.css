@@ -1,0 +1,95 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background: linear-gradient(to right, #2C3E50, #000000);
+    
+}
+
+.site-header{
+    width: 100%;
+    padding: 20px 0;
+    background: linear-gradient(to right, #364b65, #152639);
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.site-title{
+    margin: 0;
+    font-size: 32px;
+    font-weight: bold;
+    color: #ffffff;
+    letter-spacing: 2px;
+}
+
+.page{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+
+
+.container {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 10px;
+    width: 350px;
+    text-align: center;
+}
+
+.main{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+input {
+    background: rgba(255,255,255,0.2);
+    border-radius: 8px;
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 10px;
+
+}
+
+input::placeholder {
+  font-weight: bold;
+  opacity: 0.5;
+  color: white;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #4a69bd;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.card {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 8px;
+    color: white;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+.container h1{
+    color: white;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+
+
