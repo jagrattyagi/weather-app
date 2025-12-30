@@ -1,9 +1,13 @@
 from flask import Flask, render_template, request
 import  requests
+import os
+from dotenv import load_dotenv
 
 app=Flask(__name__)
 
-API_KEY = "9f9efb38d78b2978dde5a6f40689049a"
+load_dotenv()
+
+API_KEY = os.getenv("OPENWEATHER_API_KEY")
 BASE_URL="https://api.openweathermap.org/data/2.5/weather"
 
 
